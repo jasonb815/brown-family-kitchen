@@ -9,4 +9,5 @@ cd "$(dirname "${BASH_SOURCE[0]}")"
 git pull
 source .venv/bin/activate
 python3 scripts/generate_browse_pages.py
+python3 scripts/generate_cookies_index.py
 mkdocs build

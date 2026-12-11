@@ -10,6 +10,7 @@ tags:
   - cookie-swap
   - cheesecake
   - bars
+bake: oven
 status: new
 faves: false
 ---

@@ -9,6 +9,7 @@ tags:
   - christmas
   - cookie-swap
   - peanut-butter
+bake: oven
 status: new
 faves: false
 ---

@@ -9,6 +9,7 @@ tags:
   - christmas
   - cookie-swap
   - shortbread
+bake: oven
 status: new
 faves: false
 ---

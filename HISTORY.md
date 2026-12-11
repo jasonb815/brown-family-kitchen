@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-11 — Fresh Market look + The Cookie Book landing page
+- Why: BrownRecipesNN prompt to restyle the whole site and give Cookies its own landing page.
+- Changed: docs/stylesheets/extra.css (new look, light and slate); mkdocs.yml (Plus Jakarta Sans, custom palette, navigation.indexes, home hook, cookies filter JS, Cookies index in nav); docs/index.md (hero, category tiles, recently added); hooks/home.py (new: computes home counts, tiles and newest recipes); scripts/generate_cookies_index.py (new) and its committed output docs/recipes/cookies/index.md; docs/javascripts/cookies-filter.js (new); rebuild.sh (runs the cookies generator); scripts/generate_browse_pages.py (skips index.md so it is not counted as a recipe); `bake:` front matter added to the 13 cookie recipes (no wording changes); HISTORY.md.
+- Commits: CookBook-025.
+- Follow-ups: categories other than Cookies have no landing page, so their home tiles open the first recipe. A new cookie needs `bake: oven|no-bake`, a nav entry, and the regenerated index.md committed.
+
 ## 2026-11-26 — Alton Brown's Brined Turkey: tried-loved, Thanksgiving 2026 notes
 - Why: BrownRecipesNN prompt; Jason cooked the turkey for Thanksgiving 2026 and loved it.
 - Changed: docs/recipes/poultry/alton-browns-brined-turkey.md (status new -> tried-loved; "Added to the cookbook to try." replaced by four Thanksgiving 2026 notes on the triple brine batch, two turkeys in 5-gallon buckets, 18+ hour brine, 3-hour rack dry; nothing else touched); HISTORY.md. Rebuilt site/ and browse pages (not committed). By Status now: New 20, Tried Once – Loved 1, Family Recipe 1.

@@ -10,6 +10,7 @@ tags:
   - no-bake
   - candy
   - chocolate
+bake: no-bake
 status: new
 faves: false
 ---

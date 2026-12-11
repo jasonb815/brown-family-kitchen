@@ -10,6 +10,7 @@ tags:
   - cookie-swap
   - toffee
   - chocolate
+bake: oven
 status: new
 faves: false
 ---

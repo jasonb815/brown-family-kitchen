@@ -42,6 +42,8 @@ def load_recipes():
     back to the filename if a page has no title: field)."""
     recipes = []
     for path in sorted(RECIPES_DIR.rglob("*.md")):
+        if path.name == "index.md":  # category landing page, not a recipe
+            continue
         text = path.read_text(encoding="utf-8")
         match = _FRONTMATTER_RE.match(text)
         meta = yaml.safe_load(match.group(1)) if match else {}

@@ -10,6 +10,7 @@ tags:
   - cookie-swap
   - coconut
   - chocolate
+bake: oven
 status: new
 faves: false
 ---
