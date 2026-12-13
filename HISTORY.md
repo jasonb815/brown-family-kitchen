@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-13 — Chicken chili steps 4-5 wording
+- Why: BrownRecipesNN prompt; give a doneness temperature and name the right blender.
+- Changed: docs/recipes/soups/creamy-white-chicken-chili.md (step 4 adds 165°F in the thickest part; step 5 says immersion blender in the pot); HISTORY.md. Rebuilt site/ (not committed).
+- Commits: CookBook-028.
+- Follow-ups: none.
+
 ## 2026-12-13 — Creamy White Chicken Chili: cook the chicken in the soup
 - Why: BrownRecipesNN prompt; the recipe should follow Jason's method (raw chicken cooked in the simmering soup, shredded, added back).
 - Changed: docs/recipes/soups/creamy-white-chicken-chili.md (first ingredient now raw, trimmed chicken; Directions replaced with nine steps; one family note replaced with two); HISTORY.md. Rebuilt site/ (not committed).

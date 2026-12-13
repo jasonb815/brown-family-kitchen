@@ -67,8 +67,8 @@ faves: true
 1. Heat the olive oil in a large stockpot. Saute the onions for 5 minutes, then add the garlic and cook 1 minute more.
 2. Add the broth, green chiles, cumin, oregano, chili powder, smoked paprika, onion powder, garlic powder, salt and pepper. Bring to a simmer.
 3. Add the trimmed, raw chicken to the simmering soup.
-4. Cook for 20-30 minutes. Take out one piece and check that it is done. If it is, take all of the chicken out and dice or shred it.
-5. While the chicken is out of the soup, use the hot blender to blend up the onions and green chiles in the soup.
+4. Cook for 20-30 minutes. Take out one piece and check that it is done (165°F in the thickest part). If it is, take all of the chicken out and dice or shred it.
+5. While the chicken is out of the soup, use an immersion blender right in the pot to blend up the onions and green chiles in the soup.
 6. Add the diced or shredded chicken back to the soup.
 7. Add the beans and corn. Simmer 15-20 minutes, stirring now and then.
 8. Turn the heat down to low and stir in the softened cream cheese until it has completely melted.
