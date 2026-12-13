@@ -86,6 +86,7 @@ nav:
       - Snacks:
           - Frozen Banana Yogurt Pops: recipes/snacks/frozen-banana-yogurt-pops.md
       - Soups:
+          - Creamy White Chicken Chili: recipes/soups/creamy-white-chicken-chili.md
           - Hamburger Vegetable Soup: recipes/soups/hamburger-vegetable-soup.md
           - Grandpa's Chili: recipes/soups/grandpas-chili.md
   - About: about.md

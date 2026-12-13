@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-13 — Add Creamy White Chicken Chili (Soups)
+- Why: BrownRecipesNN prompt to add Meg's white chicken chili, a family favorite.
+- Changed: added docs/recipes/soups/creamy-white-chicken-chili.md (status in-rotation, faves true, source Meg B.); Soups nav entry in mkdocs.yml (first in the section); HISTORY.md. Rebuilt site/ and browse pages (not committed).
+- Commits: CookBook-026.
+- Follow-ups: the handout does not say how to cook the chicken.
+
 ## 2026-12-11 — Fresh Market look + The Cookie Book landing page
 - Why: BrownRecipesNN prompt to restyle the whole site and give Cookies its own landing page.
 - Changed: docs/stylesheets/extra.css (new look, light and slate); mkdocs.yml (Plus Jakarta Sans, custom palette, navigation.indexes, home hook, cookies filter JS, Cookies index in nav); docs/index.md (hero, category tiles, recently added); hooks/home.py (new: computes home counts, tiles and newest recipes); scripts/generate_cookies_index.py (new) and its committed output docs/recipes/cookies/index.md; docs/javascripts/cookies-filter.js (new); rebuild.sh (runs the cookies generator); scripts/generate_browse_pages.py (skips index.md so it is not counted as a recipe); `bake:` front matter added to the 13 cookie recipes (no wording changes); HISTORY.md.
