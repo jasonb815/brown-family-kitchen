@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-13 — Creamy White Chicken Chili: cook the chicken in the soup
+- Why: BrownRecipesNN prompt; the recipe should follow Jason's method (raw chicken cooked in the simmering soup, shredded, added back).
+- Changed: docs/recipes/soups/creamy-white-chicken-chili.md (first ingredient now raw, trimmed chicken; Directions replaced with nine steps; one family note replaced with two); HISTORY.md. Rebuilt site/ (not committed).
+- Commits: CookBook-027.
+- Follow-ups: none.
+
 ## 2026-12-13 — Add Creamy White Chicken Chili (Soups)
 - Why: BrownRecipesNN prompt to add Meg's white chicken chili, a family favorite.
 - Changed: added docs/recipes/soups/creamy-white-chicken-chili.md (status in-rotation, faves true, source Meg B.); Soups nav entry in mkdocs.yml (first in the section); HISTORY.md. Rebuilt site/ and browse pages (not committed).

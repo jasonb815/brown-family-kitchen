@@ -31,7 +31,7 @@ faves: true
 
 ## Ingredients
 
-- **4 lbs** boneless, skinless chicken breasts, cooked and shredded
+- **4 lbs** boneless, skinless chicken breasts, trimmed (raw)
 - **2 large** onions, diced
 - **6 cloves** garlic, minced
 - **2 tbsp** olive oil
@@ -66,9 +66,13 @@ faves: true
 
 1. Heat the olive oil in a large stockpot. Saute the onions for 5 minutes, then add the garlic and cook 1 minute more.
 2. Add the broth, green chiles, cumin, oregano, chili powder, smoked paprika, onion powder, garlic powder, salt and pepper. Bring to a simmer.
-3. Stir in the cooked, shredded chicken, the beans and the corn. Simmer 15-20 minutes, stirring now and then.
-4. Turn the heat down to low and stir in the softened cream cheese until it has completely melted.
-5. Stir in the sour cream, lime juice and cilantro. Taste and adjust the seasoning, and add a little extra broth if the chili is too thick.
+3. Add the trimmed, raw chicken to the simmering soup.
+4. Cook for 20-30 minutes. Take out one piece and check that it is done. If it is, take all of the chicken out and dice or shred it.
+5. While the chicken is out of the soup, use the hot blender to blend up the onions and green chiles in the soup.
+6. Add the diced or shredded chicken back to the soup.
+7. Add the beans and corn. Simmer 15-20 minutes, stirring now and then.
+8. Turn the heat down to low and stir in the softened cream cheese until it has completely melted.
+9. Stir in the sour cream, lime juice and cilantro. Taste and adjust the seasoning, and add a little extra broth if the chili is too thick.
 
 ## Brown Family Notes
 
@@ -76,7 +80,8 @@ faves: true
 - We cook it in Meg's porcelain-coated cast iron pot.
 - Written up from a Brown Manor Christmas cookie exchange handout.
 - The handout suggests serving it with Jason's homemade sourdough rolls.
-- The handout doesn't say how to cook the chicken, only that the 30-40 minutes starts once it is cooked and shredded.
+- The handout assumes the chicken is already cooked. Our method is to cook it raw in the simmering soup, then shred it and add it back (steps 3-6).
+- The handout's 30-40 minutes starts once the chicken is cooked; cooking the chicken in the soup first takes another 20-30 minutes.
 
 ## Shopping List
 
