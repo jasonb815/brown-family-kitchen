@@ -3,7 +3,7 @@ title: Sweet Potato Cheesecake Squares
 category: Cookies
 yield: About 16 squares
 cook_time: 40-45 minutes
-source: Megan B., Christmas cookie swap
+source: Megan B., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

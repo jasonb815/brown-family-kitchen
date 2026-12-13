@@ -3,7 +3,7 @@ title: Sugar Cookies (Cut-Out)
 category: Cookies
 yield: 30-40 cookies
 cook_time: 8-10 minutes
-source: Tiffani S., Christmas cookie swap
+source: Tiffani S., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

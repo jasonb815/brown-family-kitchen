@@ -2,7 +2,7 @@
 title: 100 Grands
 category: Cookies
 yield: About 20 bars
-source: Janet B., Christmas cookie swap
+source: Janet B., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

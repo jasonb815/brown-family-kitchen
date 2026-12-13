@@ -3,7 +3,7 @@ title: Mini Pecan Pie Bites
 category: Cookies
 yield: About 24 bites
 cook_time: 15-18 minutes
-source: Sarah K., Christmas cookie swap
+source: Sarah K., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

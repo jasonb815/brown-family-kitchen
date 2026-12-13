@@ -2,7 +2,7 @@
 title: Reindeer Poop
 category: Cookies
 yield: About 20 clusters
-source: Megan B., Christmas cookie swap
+source: Megan B., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

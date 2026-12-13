@@ -3,7 +3,7 @@ title: 3-Ingredient Shortbread Cookies
 category: Cookies
 yield: About 24 cookies
 cook_time: 10-12 minutes
-source: Tiffani S., Christmas cookie swap
+source: Tiffani S., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

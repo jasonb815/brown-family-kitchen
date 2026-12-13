@@ -3,7 +3,7 @@ title: Paleo Chocolate Crinkle Cookies
 category: Cookies
 yield: About 12 cookies
 cook_time: 10-12 minutes
-source: Jacki H., Christmas cookie swap
+source: Jacki H., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

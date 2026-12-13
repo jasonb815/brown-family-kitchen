@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-13 — Cookie swap year in source + year filter on Cookie Book
+- Why: BrownRecipesNN prompt; record which year's swap each cookie came from and filter the Cookie Book by it.
+- Changed: `source` line of the 13 cookie recipes ("<First L.>, Christmas Cookie Swap 2025"); scripts/generate_cookies_index.py (reads event and year, "Swap year" chip row, event on each card) and its output docs/recipes/cookies/index.md; docs/javascripts/cookies-filter.js (year and bake filters combine); docs/stylesheets/extra.css (chip row label and spacing, card event text); templates/recipe-template.md (convention comment); HISTORY.md. Rebuilt site/ and browse pages (not committed).
+- Commits: CookBook-029.
+- Follow-ups: a new swap's recipes need the same `source` pattern; its year chip then appears by itself.
+
 ## 2026-12-13 — Chicken chili steps 4-5 wording
 - Why: BrownRecipesNN prompt; give a doneness temperature and name the right blender.
 - Changed: docs/recipes/soups/creamy-white-chicken-chili.md (step 4 adds 165°F in the thickest part; step 5 says immersion blender in the pot); HISTORY.md. Rebuilt site/ (not committed).

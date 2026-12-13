@@ -2,7 +2,7 @@
 title: Mimi's Peppermint Bark
 category: Cookies
 yield: About 1 pan
-source: Gloria S., Christmas cookie swap
+source: Gloria S., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

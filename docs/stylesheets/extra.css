@@ -266,6 +266,8 @@
 
 .cookie-filter { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.2rem 0; }
 .cookie-filter[hidden] { display: none; }
+.cookie-filter + .cookie-filter { margin-top: -0.6rem; }
+.cookie-filter__label { align-self: center; font-size: 0.72rem; font-weight: 700; color: var(--bfk-secondary); }
 .cookie-filter button {
   min-height: 44px;
   padding: 0 1.1rem;
@@ -307,6 +309,7 @@
 }
 .cookie-card__title { font-size: 1rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; }
 .cookie-card__by,
+.cookie-card__event,
 .cookie-card__details { font-size: 0.72rem; color: var(--bfk-secondary); }
 .cookie-card__details { margin-top: auto; }
 

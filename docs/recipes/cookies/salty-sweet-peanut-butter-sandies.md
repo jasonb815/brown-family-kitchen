@@ -3,7 +3,7 @@ title: Salty-Sweet Peanut Butter Sandies
 category: Cookies
 yield: 3-4 dozen cookies
 cook_time: 12-15 minutes
-source: Bailey W., Christmas cookie swap
+source: Bailey W., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

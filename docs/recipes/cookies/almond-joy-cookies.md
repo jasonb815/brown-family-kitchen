@@ -3,7 +3,7 @@ title: Almond Joy Cookies
 category: Cookies
 yield: About 24 cookies
 cook_time: 12-14 minutes
-source: Renee J., Christmas cookie swap
+source: Renee J., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

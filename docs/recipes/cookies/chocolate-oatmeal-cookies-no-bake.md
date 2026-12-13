@@ -2,7 +2,7 @@
 title: Chocolate Oatmeal Cookies (No-Bake)
 category: Cookies
 yield: About 24 cookies
-source: Brandy K., Christmas cookie swap
+source: Brandy K., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

@@ -3,7 +3,7 @@ title: Calypso Cookies
 category: Cookies
 yield: About 24 cookies
 cook_time: 10-12 minutes
-source: Melaina K., Christmas cookie swap
+source: Melaina K., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

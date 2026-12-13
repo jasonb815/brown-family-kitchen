@@ -3,7 +3,7 @@ title: Christmas Crack Cookies
 category: Cookies
 yield: About 16 cookies
 cook_time: 8-10 minutes
-source: Kaitlyn T., Christmas cookie swap
+source: Kaitlyn T., Christmas Cookie Swap 2025
 tags:
   - cookies
   - christmas

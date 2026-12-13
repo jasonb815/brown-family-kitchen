@@ -5,6 +5,7 @@ servings: 4
 prep_time: 10 minutes
 cook_time: 30 minutes
 difficulty: Easy
+# Cookies: source is "<First L.>, Christmas Cookie Swap <YYYY>" (the year drives the Cookie Book year filter).
 source: Optional source name
 source_url: https://example.com/optional-source-link
 tags:
