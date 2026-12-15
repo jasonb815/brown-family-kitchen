@@ -43,20 +43,28 @@ def meta_table(text):
     return {k: v for k, v in zip(rows[0], rows[2]) if v not in ("", "—", "–", "-")}
 
 
+def split_source(source):
+    """(baker, event). A swap recipe may name no baker yet: just the event."""
+    baker, comma, event = str(source or "").partition(",")
+    if not comma and re.fullmatch(r"\s*Christmas Cookie Swap \d{4}\s*", baker):
+        baker, event = "", baker
+    return baker.strip(), event.strip()
+
+
 def shared_by(source):
     """'First L.' from the source field, never a full name."""
-    names = str(source or "").split(",")[0].split()
+    names = split_source(source)[0].split()
     if not names:
         return None
     return names[0] if len(names) == 1 else f"{names[0]} {names[-1][0]}."
 
 
 def swap_event(source):
-    """(event, year) from "<First L.>, Christmas Cookie Swap <YYYY>".
+    """(event, year) from "[<First L.>, ]Christmas Cookie Swap <YYYY>".
 
     The year is the event's trailing 4 digits; without one, both are None.
     """
-    event = str(source or "").partition(",")[2].strip()
+    event = split_source(source)[1]
     match = re.search(r"(?<!\d)\d{4}$", event)
     return (event, match.group()) if match else (None, None)
 

@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-15 — Add seven Christmas Cookie Swap 2026 recipes
+- Why: BrownRecipesNN prompt; add the 2026 swap recipes, supplied in ~/.scratch/incoming/cookie-swap-2026-recipes-v2.zip.
+- Changed: added 7 files under docs/recipes/cookies/ (copied unchanged; checksums verified); 7 Cookies nav entries in mkdocs.yml (alphabetical by title); scripts/generate_cookies_index.py (a `source` with no baker, just the swap name and year, gives no "Shared by" and still gets its year) and its output docs/recipes/cookies/index.md; HISTORY.md. Rebuilt site/ and browse pages (not committed).
+- Commits: CookBook-030.
+- Follow-ups: bakers still to be supplied for all 7. Gaps in the cards as noted in each recipe: hazelnut crescent directions stop partway through step 2; fudgy crinkle lists no cocoa and one sugar amount has no unit; peanut butter bars lack two amounts, pan size and yield.
+
 ## 2026-12-13 — Cookie swap year in source + year filter on Cookie Book
 - Why: BrownRecipesNN prompt; record which year's swap each cookie came from and filter the Cookie Book by it.
 - Changed: `source` line of the 13 cookie recipes ("<First L.>, Christmas Cookie Swap 2025"); scripts/generate_cookies_index.py (reads event and year, "Swap year" chip row, event on each card) and its output docs/recipes/cookies/index.md; docs/javascripts/cookies-filter.js (year and bake filters combine); docs/stylesheets/extra.css (chip row label and spacing, card event text); templates/recipe-template.md (convention comment); HISTORY.md. Rebuilt site/ and browse pages (not committed).
