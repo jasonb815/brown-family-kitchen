@@ -2,7 +2,7 @@
 title: Gluten-Free Peanut Butter Bars
 category: Cookies
 bake: no-bake
-source: Christmas Cookie Swap 2026
+source: Granny H., Christmas Cookie Swap 2026
 tags:
   - cookies
   - christmas
@@ -48,7 +48,7 @@ faves: false
 ## Brown Family Notes
 
 - Added to the cookbook to try.
-- From the Christmas Cookie Swap 2026.
+- From the Christmas Cookie Swap 2026, shared by Granny H.
 - The card gives no amount for the chocolate or the extra peanut butter, no pan size and no yield.
 
 ## Shopping List
@@ -64,4 +64,4 @@ faves: false
 
 ---
 
-*Shared at the Christmas Cookie Swap 2026. Reformatted for the Brown Family Kitchen.*
+*Shared at the Christmas Cookie Swap 2026 by Granny H. Reformatted for the Brown Family Kitchen.*

@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-15 — Credit bakers on the seven Christmas Cookie Swap 2026 recipes
+- Why: BrownRecipesNN prompt; Jason supplied the bakers.
+- Changed: `source` line, baker note and footer in the 7 cookie recipes from CookBook-030 (Caleigh, Alissa C., Sarah J., Granny H., Grandma B., Molly B., Leeann J.); regenerated docs/recipes/cookies/index.md; HISTORY.md. Rebuilt site/ (not committed).
+- Commits: CookBook-031.
+- Follow-ups: Caleigh has no last initial yet. The card gaps noted in the CookBook-030 entry are still open.
+
 ## 2026-12-15 — Add seven Christmas Cookie Swap 2026 recipes
 - Why: BrownRecipesNN prompt; add the 2026 swap recipes, supplied in ~/.scratch/incoming/cookie-swap-2026-recipes-v2.zip.
 - Changed: added 7 files under docs/recipes/cookies/ (copied unchanged; checksums verified); 7 Cookies nav entries in mkdocs.yml (alphabetical by title); scripts/generate_cookies_index.py (a `source` with no baker, just the swap name and year, gives no "Shared by" and still gets its year) and its output docs/recipes/cookies/index.md; HISTORY.md. Rebuilt site/ and browse pages (not committed).

@@ -3,7 +3,7 @@ title: Rolo Pretzel Bites
 category: Cookies
 bake: oven
 cook_time: 3 minutes
-source: Christmas Cookie Swap 2026
+source: Leeann J., Christmas Cookie Swap 2026
 tags:
   - cookies
   - christmas
@@ -45,7 +45,7 @@ faves: false
 ## Brown Family Notes
 
 - Added to the cookbook to try.
-- From the Christmas Cookie Swap 2026.
+- From the Christmas Cookie Swap 2026, shared by Leeann J.
 
 ## Shopping List
 
@@ -56,4 +56,4 @@ faves: false
 
 ---
 
-*Shared at the Christmas Cookie Swap 2026. Reformatted for the Brown Family Kitchen.*
+*Shared at the Christmas Cookie Swap 2026 by Leeann J. Reformatted for the Brown Family Kitchen.*

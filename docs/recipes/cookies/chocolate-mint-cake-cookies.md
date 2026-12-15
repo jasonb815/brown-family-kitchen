@@ -4,7 +4,7 @@ category: Cookies
 bake: oven
 yield: 25 cookies
 cook_time: 7-9 minutes
-source: Christmas Cookie Swap 2026
+source: Caleigh, Christmas Cookie Swap 2026
 tags:
   - cookies
   - christmas
@@ -47,7 +47,7 @@ faves: false
 ## Brown Family Notes
 
 - Added to the cookbook to try.
-- From the Christmas Cookie Swap 2026.
+- From the Christmas Cookie Swap 2026, shared by Caleigh.
 - The card does not give the size of the cake mix box.
 
 ## Shopping List
@@ -65,4 +65,4 @@ faves: false
 
 ---
 
-*Shared at the Christmas Cookie Swap 2026. Reformatted for the Brown Family Kitchen.*
+*Shared at the Christmas Cookie Swap 2026 by Caleigh. Reformatted for the Brown Family Kitchen.*

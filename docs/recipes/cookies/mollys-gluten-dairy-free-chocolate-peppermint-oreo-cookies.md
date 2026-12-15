@@ -4,7 +4,7 @@ category: Cookies
 bake: oven
 yield: About 20 cookies
 cook_time: 10-12 minutes
-source: Christmas Cookie Swap 2026
+source: Molly B., Christmas Cookie Swap 2026
 tags:
   - cookies
   - christmas
@@ -47,7 +47,7 @@ faves: false
 ## Brown Family Notes
 
 - Added to the cookbook to try.
-- From the Christmas Cookie Swap 2026.
+- From the Christmas Cookie Swap 2026, shared by Molly B.
 - "Molly's" is written above the title on the card.
 
 ## Shopping List
@@ -59,4 +59,4 @@ faves: false
 
 ---
 
-*Shared at the Christmas Cookie Swap 2026. Reformatted for the Brown Family Kitchen.*
+*Shared at the Christmas Cookie Swap 2026 by Molly B. Reformatted for the Brown Family Kitchen.*

@@ -3,7 +3,7 @@ title: Hazelnut Crescent Cookies
 category: Cookies
 bake: oven
 cook_time: 20+ minutes
-source: Christmas Cookie Swap 2026
+source: Grandma B., Christmas Cookie Swap 2026
 tags:
   - cookies
   - christmas
@@ -46,7 +46,7 @@ faves: false
 ## Brown Family Notes
 
 - Added to the cookbook to try.
-- From the Christmas Cookie Swap 2026.
+- From the Christmas Cookie Swap 2026, shared by Grandma B.
 - The card says 325°F, with a note that you may need to increase the temperature depending on how your oven heats. Total time is written as 20+ minutes.
 - The card does not give a yield.
 - The directions on the card are incomplete (see above). Ask the baker for the rest.
@@ -66,4 +66,4 @@ faves: false
 
 ---
 
-*Shared at the Christmas Cookie Swap 2026. Reformatted for the Brown Family Kitchen.*
+*Shared at the Christmas Cookie Swap 2026 by Grandma B. Reformatted for the Brown Family Kitchen.*

@@ -4,7 +4,7 @@ category: Cookies
 bake: oven
 yield: 2 dozen cookies
 cook_time: About 10 minutes
-source: Christmas Cookie Swap 2026
+source: Alissa C., Christmas Cookie Swap 2026
 tags:
   - cookies
   - christmas
@@ -49,7 +49,7 @@ faves: false
 ## Brown Family Notes
 
 - Added to the cookbook to try.
-- From the Christmas Cookie Swap 2026, on a printed recipe sheet. The original source of the recipe is not known.
+- From the Christmas Cookie Swap 2026, shared by Alissa C., on a printed recipe sheet. The original source of the recipe is not known.
 
 ## Shopping List
 
@@ -66,4 +66,4 @@ faves: false
 
 ---
 
-*Shared at the Christmas Cookie Swap 2026. Reformatted for the Brown Family Kitchen.*
+*Shared at the Christmas Cookie Swap 2026 by Alissa C. Reformatted for the Brown Family Kitchen.*

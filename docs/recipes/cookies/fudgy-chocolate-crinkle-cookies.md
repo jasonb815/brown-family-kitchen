@@ -5,7 +5,7 @@ bake: oven
 yield: Serves 12-15
 cook_time: 10-13 minutes
 chill_time: 2 hours to overnight
-source: Christmas Cookie Swap 2026
+source: Sarah J., Christmas Cookie Swap 2026
 tags:
   - cookies
   - christmas
@@ -59,7 +59,7 @@ faves: false
 ## Brown Family Notes
 
 - Added to the cookbook to try.
-- From the Christmas Cookie Swap 2026.
+- From the Christmas Cookie Swap 2026, shared by Sarah J.
 - Despite the name, the card lists no cocoa or chocolate. The dry ingredients it names are flour, baking powder and salt, so something may be missing.
 - The first sugar line has no unit written on the card (it reads "1/2 granulated sugar").
 
@@ -80,4 +80,4 @@ faves: false
 
 ---
 
-*Shared at the Christmas Cookie Swap 2026. Reformatted for the Brown Family Kitchen.*
+*Shared at the Christmas Cookie Swap 2026 by Sarah J. Reformatted for the Brown Family Kitchen.*
