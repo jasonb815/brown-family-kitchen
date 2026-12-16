@@ -50,3 +50,16 @@ Each recipe can have a "Photos" section at the bottom with the original recipe c
 4. Rebuild with `./rebuild.sh`, then commit the new JPEGs and the changed recipe.
 
 The script needs `pip install -r requirements-tools.txt` in the venv (already done on the server).
+
+## Auto-deploy
+
+`scripts/auto_deploy.sh` makes the live site follow GitHub. It fetches `origin/main` and, when there are new commits, fast-forwards and runs `./rebuild.sh`. It does nothing on its own: it has to be scheduled (cron or a timer).
+
+It refuses to deploy, and changes nothing, if the checkout is not on `main`, a tracked file is modified or staged, or local `main` has commits that GitHub does not. It only reacts to commits that are on GitHub and not yet checked out here, so after committing or pulling on the server, run `./rebuild.sh` yourself.
+
+- Log: `tail -n 20 ~/.local/state/brown-family-kitchen/auto-deploy.log`
+- Output of the last build: `~/.local/state/brown-family-kitchen/last-build.log`
+- Last deployed commit: `~/.local/state/brown-family-kitchen/last-deployed-commit`
+- Disable (if scheduled with cron): `crontab -l | grep -vF 'scripts/auto_deploy.sh' | crontab -`
+
+If a build fails, the live site may be empty or partial, and the script will not retry. Read `last-build.log`, fix the problem, then run `./rebuild.sh`.

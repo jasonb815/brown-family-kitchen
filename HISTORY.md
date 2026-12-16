@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-16 — Auto-deploy script (not yet scheduled)
+- Why: BrownRecipesNN prompt; the live site should follow GitHub automatically.
+- Changed: added scripts/auto_deploy.sh (fetch, fast-forward only, ./rebuild.sh; locked and logged); "Auto-deploy" section in README.md; HISTORY.md. No timer or cron entry installed; site/ not rebuilt.
+- Commits: CookBook-032.
+- Follow-ups: Jason to approve the schedule. A failed build leaves site/ empty (mkdocs cleans it first) and is not retried; consider building into a temp directory and swapping. rebuild.sh has no lock, so a manual rebuild can overlap an automatic one. When scheduled, update the "no automation" notes in CLAUDE.md and rebuild.sh.
+
 ## 2026-12-15 — Credit bakers on the seven Christmas Cookie Swap 2026 recipes
 - Why: BrownRecipesNN prompt; Jason supplied the bakers.
 - Changed: `source` line, baker note and footer in the 7 cookie recipes from CookBook-030 (Caleigh, Alissa C., Sarah J., Granny H., Grandma B., Molly B., Leeann J.); regenerated docs/recipes/cookies/index.md; HISTORY.md. Rebuilt site/ (not committed).
