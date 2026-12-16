@@ -49,7 +49,7 @@ on_exit() {
 mkdir -p "$STATE_DIR"
 trap on_exit EXIT
 
-# rebuild.sh has no lock of its own, so this only excludes other auto-deploy runs.
+# rebuild.sh takes this same lock, so a manual rebuild and a deploy never overlap.
 exec 9>"$LOCK"
 if ! flock -n 9; then
     log "skipped: another run holds the lock"
@@ -81,9 +81,9 @@ if ! out=$(git merge --ff-only --quiet origin/main 2>&1); then
     fail "ERROR fast-forward failed: ${out//$'\n'/ | }"
 fi
 
-if ! "$DEPLOY_CMD" >"$BUILD_LOG" 2>&1; then
+if ! AUTO_DEPLOY_LOCK_HELD=1 "$DEPLOY_CMD" >"$BUILD_LOG" 2>&1; then
     last=$(tail -n 8 "$BUILD_LOG")
-    fail "DEPLOY FAILED ${head:0:7} -> ${remote:0:7}: the live site may be stale or BROKEN (mkdocs empties site/ before building). Not retried. Full output in $BUILD_LOG. Tail: ${last//$'\n'/ | }"
+    fail "DEPLOY FAILED ${head:0:7} -> ${remote:0:7}: the live site is probably STALE (rebuild.sh only swaps in a good build). Not retried. Full output in $BUILD_LOG. Tail: ${last//$'\n'/ | }"
 fi
 
 # rebuild.sh pulls again, so record what is checked out now.

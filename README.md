@@ -1,26 +1,17 @@
 # The Brown Family Kitchen
 
-A durable family recipe system built with Markdown, Material for MkDocs, GitHub Actions, and GitHub Pages.
+A durable family recipe system built with Markdown and Material for MkDocs, published at <https://recipes.jabatit.com>.
 
 ## How it works
 
 1. Rough recipes enter `recipe-inbox/`.
 2. Cleaned recipes use `templates/recipe-template.md`.
 3. Published recipes live under `docs/recipes/`.
-4. GitHub Actions validates every recipe and rebuilds the website after each commit to `main`.
+4. The site is built on the server by `./rebuild.sh`. Nothing is built or published by GitHub.
 
-## First-time GitHub setup
+## How the site is published
 
-1. Create a public repository named `brown-family-kitchen`.
-2. Upload this package to the repository.
-3. Confirm `mkdocs.yml` contains your GitHub username.
-4. Commit to `main`.
-5. Open **Settings > Pages**.
-6. Set Pages to deploy from the `gh-pages` branch and `/ (root)`.
-
-The published address will be:
-
-`https://jasonb815.github.io/brown-family-kitchen/`
+`./rebuild.sh` pulls, generates the browse pages and the Cookie Book (neither is committed), builds into `.site-new`, and swaps that into `site/`, the folder nginx serves. If the build fails or looks too small, `site/` is left as it was. The previous build stays in `.site-prev`, and the script prints the command to roll back to it.
 
 ## Add or update a recipe
 
@@ -53,7 +44,7 @@ The script needs `pip install -r requirements-tools.txt` in the venv (already do
 
 ## Auto-deploy
 
-`scripts/auto_deploy.sh` makes the live site follow GitHub. It fetches `origin/main` and, when there are new commits, fast-forwards and runs `./rebuild.sh`. It does nothing on its own: it has to be scheduled (cron or a timer).
+`scripts/auto_deploy.sh` makes the live site follow GitHub. It fetches `origin/main` and, when there are new commits, fast-forwards and runs `./rebuild.sh`. It is NOT scheduled: it does nothing until the owner installs the cron line.
 
 It refuses to deploy, and changes nothing, if the checkout is not on `main`, a tracked file is modified or staged, or local `main` has commits that GitHub does not. It only reacts to commits that are on GitHub and not yet checked out here, so after committing or pulling on the server, run `./rebuild.sh` yourself.
 
@@ -62,4 +53,4 @@ It refuses to deploy, and changes nothing, if the checkout is not on `main`, a t
 - Last deployed commit: `~/.local/state/brown-family-kitchen/last-deployed-commit`
 - Disable (if scheduled with cron): `crontab -l | grep -vF 'scripts/auto_deploy.sh' | crontab -`
 
-If a build fails, the live site may be empty or partial, and the script will not retry. Read `last-build.log`, fix the problem, then run `./rebuild.sh`.
+If a build fails, the live site keeps the previous version and the script will not retry. Read `last-build.log`, fix the problem, then run `./rebuild.sh`. A manual rebuild and a deploy share one lock, so `./rebuild.sh` refuses to start while a deploy is running.

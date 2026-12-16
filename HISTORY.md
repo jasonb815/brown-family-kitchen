@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-16 — Safer deploys (temp-dir build and swap, shared lock, generated index untracked)
+- Why: BrownRecipesNN prompt; a failed build used to empty the live site, a manual rebuild could overlap a deploy, and a rebuild could leave the tracked Cookie Book page modified.
+- Changed: rebuild.sh (builds into .site-new, checks it, swaps into site/, keeps .site-prev; takes .git/auto_deploy.lock); scripts/auto_deploy.sh (tells rebuild.sh it holds the lock; failure message); docs/recipes/cookies/index.md untracked and git-ignored; .gitignore; generator header comment; README.md and CLAUDE.md (no GitHub Actions publishing; auto-deploy is not scheduled); HISTORY.md. Ran ./rebuild.sh once.
+- Commits: CookBook-034.
+- Follow-ups: auto-deploy still not scheduled. mkdocs.yml site_url still points at GitHub Pages. README still mentions recipe-inbox/, CONTRIBUTING.md and scripts/validate_recipes.py, which do not exist.
+
 ## 2026-12-16 — Complete the Hazelnut Crescent Cookies recipe
 - Why: BrownRecipesNN prompt; the full recipe replaces the card that stopped partway through the directions.
 - Changed: docs/recipes/cookies/hazelnut-crescent-cookies.md (copied unchanged from hazelnut-update.zip, checksum verified); regenerated docs/recipes/cookies/index.md (yield and bake time on the card); HISTORY.md. Rebuilt site/ (not committed).

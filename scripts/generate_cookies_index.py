@@ -2,8 +2,9 @@
 """Generates docs/recipes/cookies/index.md ("The Cookie Book") from the
 front matter and recipe-meta table of every other file in that folder.
 
-The output is committed (it is a real page). rebuild.sh regenerates it
-before every build, so edit this script, not the page. PyYAML comes with
+The output is generated at build time and is not committed (it is
+git-ignored). rebuild.sh creates it before every build, so edit this script,
+not the page. PyYAML comes with
 mkdocs, as in generate_browse_pages.py.
 """
 import html
