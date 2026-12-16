@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-16 — Complete the Hazelnut Crescent Cookies recipe
+- Why: BrownRecipesNN prompt; the full recipe replaces the card that stopped partway through the directions.
+- Changed: docs/recipes/cookies/hazelnut-crescent-cookies.md (copied unchanged from hazelnut-update.zip, checksum verified); regenerated docs/recipes/cookies/index.md (yield and bake time on the card); HISTORY.md. Rebuilt site/ (not committed).
+- Commits: CookBook-033.
+- Follow-ups: ask Grandma B. whether the vanilla is 1 1/2 tablespoons (card) or teaspoons (printed recipe).
+
 ## 2026-12-16 — Auto-deploy script (not yet scheduled)
 - Why: BrownRecipesNN prompt; the live site should follow GitHub automatically.
 - Changed: added scripts/auto_deploy.sh (fetch, fast-forward only, ./rebuild.sh; locked and logged); "Auto-deploy" section in README.md; HISTORY.md. No timer or cron entry installed; site/ not rebuilt.
