@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-16 — Hazelnut vanilla to teaspoons; allergy warnings on Molly's and the PB bars
+- Why: BrownRecipesNN prompt; settle the vanilla amount and warn about two allergen traps.
+- Changed: hazelnut-crescent-cookies.md (1 1/2 tsp, note reworded); mollys-gluten-dairy-free-chocolate-peppermint-oreo-cookies.md (dairy warning and note); gluten-free-peanut-butter-bars.md (certified gluten-free oats warning and note); HISTORY.md. Rebuilt site/ (not committed).
+- Commits: CookBook-035.
+- Follow-ups: none.
+
 ## 2026-12-16 — Safer deploys (temp-dir build and swap, shared lock, generated index untracked)
 - Why: BrownRecipesNN prompt; a failed build used to empty the live site, a manual rebuild could overlap a deploy, and a rebuild could leave the tracked Cookie Book page modified.
 - Changed: rebuild.sh (builds into .site-new, checks it, swaps into site/, keeps .site-prev; takes .git/auto_deploy.lock); scripts/auto_deploy.sh (tells rebuild.sh it holds the lock; failure message); docs/recipes/cookies/index.md untracked and git-ignored; .gitignore; generator header comment; README.md and CLAUDE.md (no GitHub Actions publishing; auto-deploy is not scheduled); HISTORY.md. Ran ./rebuild.sh once.

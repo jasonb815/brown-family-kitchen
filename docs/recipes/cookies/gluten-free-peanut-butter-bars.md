@@ -27,6 +27,9 @@ faves: false
 
 </div>
 
+!!! warning "Use certified gluten-free oats"
+    Oats do not contain gluten themselves, but regular oats are often contaminated with wheat, barley or rye while they are grown and processed. The card says only "raw oats", so for a truly gluten-free batch use oats labeled certified gluten-free, and check the melting chocolate and peanut butter labels too.
+
 ## Ingredients
 
 - Melting chocolate (amount not given)
@@ -50,6 +53,7 @@ faves: false
 - Added to the cookbook to try.
 - From the Christmas Cookie Swap 2026, shared by Granny H.
 - The card gives no amount for the chocolate or the extra peanut butter, no pan size and no yield.
+- Allergy note added after checking online: the card does not say the oats are certified gluten-free, so check that before serving this to anyone who avoids gluten.
 
 ## Shopping List
 

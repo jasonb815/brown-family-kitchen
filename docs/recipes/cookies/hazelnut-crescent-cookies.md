@@ -33,7 +33,7 @@ faves: false
 - **2 cups** all-purpose flour
 - **2 cups** toasted hazelnuts (1 cup finely chopped and 1 cup processed into a coarse, cornmeal-like texture)
 - **3/4 tsp** salt
-- **1 1/2 tbsp** vanilla (see the notes below)
+- **1 1/2 tsp** vanilla (see the notes below)
 - **1 1/2 cups** powdered sugar (for coating)
 
 ## Directions
@@ -54,7 +54,7 @@ faves: false
 - From the Christmas Cookie Swap 2026, shared by Grandma B.
 - The directions come from a printed copy of the recipe that was given with the card.
 - The card says 325°F, with a note that you may need to raise the temperature depending on how your oven heats. It gives a total time of 20+ minutes. The printed recipe says to bake 15 to 19 minutes.
-- The card says 1 1/2 **tablespoons** of vanilla. The printed recipe says 1 1/2 **teaspoons**. Check with Grandma B. which one she uses.
+- The card says 1 1/2 **tablespoons** of vanilla, but the printed recipe says 1 1/2 **teaspoons**, and that is the amount used here.
 - The card says just "sugar". The printed recipe calls for superfine sugar, with 1/2 cup written in by hand.
 - The printed recipe makes about 4 dozen cookies.
 

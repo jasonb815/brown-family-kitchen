@@ -29,6 +29,9 @@ faves: false
 
 </div>
 
+!!! warning "Not dairy-free as written"
+    Andes peppermint crunch baking chips contain milk (nonfat milk, milk protein concentrate and lactose are in the ingredients). If this cookie needs to be dairy-free, use a peppermint baking chip or crushed candy canes that are labeled dairy-free, and read every label first.
+
 ## Ingredients
 
 - **2 packages** Sweet Loren's fudge cookies
@@ -49,6 +52,7 @@ faves: false
 - Added to the cookbook to try.
 - From the Christmas Cookie Swap 2026, shared by Molly B.
 - "Molly's" is written above the title on the card.
+- Allergy note added after checking ingredient lists online in December 2026. Sweet Loren's products are labeled gluten-free and dairy-free, and Oreo describes its gluten-free cookies as dairy-free, but labels change and cross-contact warnings vary, so check the packages.
 
 ## Shopping List
 
