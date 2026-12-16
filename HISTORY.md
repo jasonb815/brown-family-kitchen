@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-16 — site_url, README cleanup, quieter auto-deploy log
+- Why: BrownRecipesNN prompt; links pointed at the old GitHub Pages address, the README named files that do not exist, and "up to date" lines would have crowded events out of the log.
+- Changed: mkdocs.yml (site_url is https://recipes.jabatit.com/); README.md (removed recipe-inbox/, CONTRIBUTING.md and validate_recipes.py references; last-checked in Auto-deploy); scripts/auto_deploy.sh (no "up to date" log line; writes ~/.local/state/brown-family-kitchen/last-checked); HISTORY.md. Rebuilt site/ (not committed).
+- Commits: CookBook-036.
+- Follow-ups: auto-deploy still not scheduled.
+
 ## 2026-12-16 — Hazelnut vanilla to teaspoons; allergy warnings on Molly's and the PB bars
 - Why: BrownRecipesNN prompt; settle the vanilla amount and warn about two allergen traps.
 - Changed: hazelnut-crescent-cookies.md (1 1/2 tsp, note reworded); mollys-gluten-dairy-free-chocolate-peppermint-oreo-cookies.md (dairy warning and note); gluten-free-peanut-butter-bars.md (certified gluten-free oats warning and note); HISTORY.md. Rebuilt site/ (not committed).

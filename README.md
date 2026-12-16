@@ -4,10 +4,9 @@ A durable family recipe system built with Markdown and Material for MkDocs, publ
 
 ## How it works
 
-1. Rough recipes enter `recipe-inbox/`.
-2. Cleaned recipes use `templates/recipe-template.md`.
-3. Published recipes live under `docs/recipes/`.
-4. The site is built on the server by `./rebuild.sh`. Nothing is built or published by GitHub.
+1. Cleaned recipes use `templates/recipe-template.md`.
+2. Published recipes live under `docs/recipes/`.
+3. The site is built on the server by `./rebuild.sh`. Nothing is built or published by GitHub.
 
 ## How the site is published
 
@@ -15,10 +14,9 @@ A durable family recipe system built with Markdown and Material for MkDocs, publ
 
 ## Add or update a recipe
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). The usual flow is:
+The usual flow is:
 
 ```bash
-python scripts/validate_recipes.py
 mkdocs serve
 ```
 
@@ -48,7 +46,8 @@ The script needs `pip install -r requirements-tools.txt` in the venv (already do
 
 It refuses to deploy, and changes nothing, if the checkout is not on `main`, a tracked file is modified or staged, or local `main` has commits that GitHub does not. It only reacts to commits that are on GitHub and not yet checked out here, so after committing or pulling on the server, run `./rebuild.sh` yourself.
 
-- Log: `tail -n 20 ~/.local/state/brown-family-kitchen/auto-deploy.log`
+- Log: `tail -n 20 ~/.local/state/brown-family-kitchen/auto-deploy.log`. It only shows events (deploys, refusals, failures, lock skips), not quiet "up to date" runs.
+- Is it running: `cat ~/.local/state/brown-family-kitchen/last-checked` (time, commit and result of the last run that compared with GitHub)
 - Output of the last build: `~/.local/state/brown-family-kitchen/last-build.log`
 - Last deployed commit: `~/.local/state/brown-family-kitchen/last-deployed-commit`
 - Disable (if scheduled with cron): `crontab -l | grep -vF 'scripts/auto_deploy.sh' | crontab -`
