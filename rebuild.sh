@@ -5,9 +5,12 @@
 #
 # The site is built into .site-new and only swapped into site/ (which nginx
 # serves) if the build succeeds. The previous site is kept in .site-prev.
+# After a swap, cookies.json is copied to COOKIES_SITE_DIR (cookies.jabatit.com).
 set -euo pipefail
 
 cd "$(dirname "${BASH_SOURCE[0]}")"
+
+COOKIES_SITE_DIR=${COOKIES_SITE_DIR:-/var/www/brown-manor-cookies}
 
 # Same lock as scripts/auto_deploy.sh, which already holds it when it calls us.
 if [ "${AUTO_DEPLOY_LOCK_HELD:-}" != 1 ]; then
@@ -66,4 +69,24 @@ end=$(date +%s%N)
 echo "rebuild: site/ updated ($new_count files; swap took under $(((end - start) / 1000000 + 1)) ms)."
 if [ -d .site-prev ]; then
     echo "rebuild: to roll back one step: cd $PWD && rm -rf .site-new && mv -T site .site-new && mv -T .site-prev site"
+fi
+
+# Publish cookies.json to the cookie exchange site. The new site is already
+# live, so a problem here only warns. Nothing else there is touched.
+publish_cookies_json() {
+    local tmp
+    [ -f site/cookies.json ] || { echo "site/cookies.json is missing"; return 1; }
+    [ -d "$COOKIES_SITE_DIR" ] && [ -w "$COOKIES_SITE_DIR" ] || { echo "$COOKIES_SITE_DIR is missing or not writable"; return 1; }
+    tmp=$(mktemp "$COOKIES_SITE_DIR/.cookies.json.XXXXXX") || return 1
+    if cp site/cookies.json "$tmp" && chmod 644 "$tmp" && mv -fT "$tmp" "$COOKIES_SITE_DIR/cookies.json"; then
+        return 0
+    fi
+    rm -f "$tmp"
+    return 1
+}
+
+if publish_cookies_json; then
+    echo "rebuild: cookies.json published to $COOKIES_SITE_DIR."
+else
+    echo "rebuild: WARNING: cookies.json was NOT published to $COOKIES_SITE_DIR; the recipe site was updated anyway." >&2
 fi

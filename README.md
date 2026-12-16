@@ -12,6 +12,10 @@ A durable family recipe system built with Markdown and Material for MkDocs, publ
 
 `./rebuild.sh` pulls, generates the browse pages and the Cookie Book (neither is committed), builds into `.site-new`, and swaps that into `site/`, the folder nginx serves. If the build fails or looks too small, `site/` is left as it was. The previous build stays in `.site-prev`, and the script prints the command to roll back to it.
 
+## cookies.json
+
+`cookies.json` is the list of cookie recipes as data (title, baker, year, type, short detail, slug). `scripts/generate_cookies_index.py` writes it to `docs/cookies.json` (generated and git-ignored), MkDocs publishes it at <https://recipes.jabatit.com/cookies.json>, and after a successful build `./rebuild.sh` copies it to `COOKIES_SITE_DIR` (default `/var/www/brown-manor-cookies`), where Meg's `app.js` on cookies.jabatit.com reads it. A failed copy only prints a warning.
+
 ## Add or update a recipe
 
 The usual flow is:

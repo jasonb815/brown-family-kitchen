@@ -12,6 +12,7 @@
 - Repo: https://github.com/jasonb815/brown-family-kitchen.git
 - Run/service: no service; nginx serves the built folder /var/www/brown-family-kitchen/site directly
 - Deploy: the site is built on this server by ./rebuild.sh (git pull, generate pages, mkdocs build into .site-new, swap into site/; previous build kept in .site-prev). There is no GitHub Actions or GitHub Pages publishing. Jason runs it by hand. scripts/auto_deploy.sh exists but is NOT scheduled until Jason installs the cron line
+- cookies.json: `cookies.json` is the list of cookie recipes as data (title, baker, year, type, short detail, slug). `scripts/generate_cookies_index.py` writes it to `docs/cookies.json` (generated and git-ignored), MkDocs publishes it at <https://recipes.jabatit.com/cookies.json>, and after a successful build `./rebuild.sh` copies it to `COOKIES_SITE_DIR` (default `/var/www/brown-manor-cookies`), where Meg's `app.js` on cookies.jabatit.com reads it. A failed copy only prints a warning.
 - Secrets live in: none; the project has no secrets or environment variables
 
 ## Project conventions (win over the baseline where they differ)

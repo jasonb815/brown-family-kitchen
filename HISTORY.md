@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-16 — Generate cookies.json and publish it to the cookie exchange site
+- Why: BrownRecipesNN prompt; make this repo the single source of the recipe list on cookies.jabatit.com.
+- Changed: scripts/generate_cookies_index.py (also writes docs/cookies.json; index.md unchanged); rebuild.sh (after a successful swap, copies it to COOKIES_SITE_DIR, default /var/www/brown-manor-cookies; failure only warns); .gitignore; README.md; CLAUDE.md; HISTORY.md. Ran ./rebuild.sh.
+- Commits: CookBook-037.
+- Follow-ups: deploy the app.js that reads cookies.json (done outside git). Auto-deploy still not scheduled.
+
 ## 2026-12-16 — site_url, README cleanup, quieter auto-deploy log
 - Why: BrownRecipesNN prompt; links pointed at the old GitHub Pages address, the README named files that do not exist, and "up to date" lines would have crowded events out of the log.
 - Changed: mkdocs.yml (site_url is https://recipes.jabatit.com/); README.md (removed recipe-inbox/, CONTRIBUTING.md and validate_recipes.py references; last-checked in Auto-deploy); scripts/auto_deploy.sh (no "up to date" log line; writes ~/.local/state/brown-family-kitchen/last-checked); HISTORY.md. Rebuilt site/ (not committed).

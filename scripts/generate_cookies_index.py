@@ -6,15 +6,21 @@ The output is generated at build time and is not committed (it is
 git-ignored). rebuild.sh creates it before every build, so edit this script,
 not the page. PyYAML comes with
 mkdocs, as in generate_browse_pages.py.
+
+It also writes docs/cookies.json (git-ignored too), the same list as data for
+cookies.jabatit.com; rebuild.sh copies it there.
 """
 import html
+import json
 import re
+from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
 
 COOKIES_DIR = Path(__file__).resolve().parent.parent / "docs" / "recipes" / "cookies"
 OUTPUT = COOKIES_DIR / "index.md"
+JSON_OUTPUT = COOKIES_DIR.parent.parent / "cookies.json"
 BAKE_LABELS = {"oven": ("Oven", "Oven-baked", "oven-baked"), "no-bake": ("No-bake", "No-bake", "no-bake")}
 
 _FRONTMATTER_RE = re.compile(r"\A---\s*\n(.*?\n)---\s*\n", re.DOTALL)
@@ -94,6 +100,7 @@ def load_cookies():
             "details": " · ".join(details),
             "event": event,
             "year": year,
+            "source": str(meta.get("source") or ""),
         })
     return sorted(cookies, key=lambda c: c["title"].lower())
 
@@ -168,9 +175,40 @@ def render(cookies):
     return "\n".join(lines)
 
 
+def natural_key(title):
+    """Case-insensitive, with runs of digits compared as numbers."""
+    return [int(part) if part.isdigit() else part for part in re.split(r"(\d+)", title.lower())]
+
+
+def json_entry(c):
+    """Only what the Cookie Book card already shows; never notes or ingredients."""
+    baker = re.match(r"(.*?),\s*Christmas Cookie Swap", c["source"])
+    year = re.search(r"Christmas Cookie Swap (\d{4})(?!\d)", c["source"])
+    if not year:
+        print(f"WARNING: {c['slug']}.md: no swap year in 'source'; cookies.json gets year \"\".")
+    return {
+        "title": c["title"],
+        "baker": baker.group(1).strip() if baker else "",
+        "year": year.group(1) if year else "",
+        "type": BAKE_LABELS[c["bake"]][1] if c["bake"] else "",
+        "detail": c["details"],
+        "slug": c["slug"],
+    }
+
+
+def render_json(cookies):
+    data = {
+        "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "count": len(cookies),
+        "recipes": [json_entry(c) for c in sorted(cookies, key=lambda c: natural_key(c["title"]))],
+    }
+    return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+
+
 def main():
     cookies = load_cookies()
     OUTPUT.write_text(render(cookies), encoding="utf-8")
+    JSON_OUTPUT.write_text(render_json(cookies), encoding="utf-8")
     print(f"Generated the Cookie Book from {len(cookies)} recipe(s).")
 
 
