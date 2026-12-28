@@ -63,7 +63,7 @@ tags:
 
 ## Brown Family Notes
 
-- Tried it and it was yummy.
+- Made for Christmas Eve 2026 by Ella and it was yummy!
 
 ## Shopping List
 
