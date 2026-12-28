@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-28 — Docs: auto-deploy is scheduled
+- Why: BrownRecipesNN prompt; README.md and CLAUDE.md still said auto-deploy was not scheduled. It has run from jason's user crontab every 5 minutes since 2026-12-16 (confirmed with crontab -l).
+- Changed: one line each in README.md and CLAUDE.md; HISTORY.md. Nothing else.
+- Commits: CookBook-039.
+- Follow-ups: the header comment in rebuild.sh still says auto_deploy.sh is "not scheduled until its cron line is installed".
+
 ## 2026-12-28 — Add Puff Pastry Danish (Desserts)
 - Why: BrownRecipesNN prompt R7K2D9QX; add the family's tried-and-loved raspberry cream cheese danish (source: Simmer And Sage).
 - Changed: added docs/recipes/desserts/puff-pastry-danish.md (status tried-loved); Desserts nav entry in mkdocs.yml (after Gluten-Free Coconut Cream Cake); HISTORY.md. Rebuilt site/ (not committed).

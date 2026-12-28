@@ -46,7 +46,7 @@ The script needs `pip install -r requirements-tools.txt` in the venv (already do
 
 ## Auto-deploy
 
-`scripts/auto_deploy.sh` makes the live site follow GitHub. It fetches `origin/main` and, when there are new commits, fast-forwards and runs `./rebuild.sh`. It is NOT scheduled: it does nothing until the owner installs the cron line.
+`scripts/auto_deploy.sh` makes the live site follow GitHub. It fetches `origin/main` and, when there are new commits, fast-forwards and runs `./rebuild.sh`. It runs every 5 minutes from jason's user crontab (since 2026-12-16).
 
 It refuses to deploy, and changes nothing, if the checkout is not on `main`, a tracked file is modified or staged, or local `main` has commits that GitHub does not. It only reacts to commits that are on GitHub and not yet checked out here, so after committing or pulling on the server, run `./rebuild.sh` yourself.
 
