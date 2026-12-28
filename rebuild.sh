@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Rebuild helper for The Brown Family Kitchen site. Run by hand, or by
-# scripts/auto_deploy.sh (which is not scheduled until its cron line is installed).
+# scripts/auto_deploy.sh (which runs every 5 minutes from jason's user crontab).
 # Usage: ./rebuild.sh
 #
 # The site is built into .site-new and only swapped into site/ (which nginx

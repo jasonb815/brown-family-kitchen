@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-28 — rebuild.sh header comment: auto-deploy is scheduled
+- Why: BrownRecipesNN prompt; the comment still said auto_deploy.sh was not scheduled. It has run from jason's user crontab every 5 minutes since 2026-12-16.
+- Changed: one comment line in rebuild.sh (no code change); HISTORY.md.
+- Commits: CookBook-040.
+- Follow-ups: none.
+
 ## 2026-12-28 — Docs: auto-deploy is scheduled
 - Why: BrownRecipesNN prompt; README.md and CLAUDE.md still said auto-deploy was not scheduled. It has run from jason's user crontab every 5 minutes since 2026-12-16 (confirmed with crontab -l).
 - Changed: one line each in README.md and CLAUDE.md; HISTORY.md. Nothing else.
