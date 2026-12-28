@@ -2,6 +2,12 @@
 
 Newest first. One entry per session that changes something. Format is defined in CLAUDE.md.
 
+## 2026-12-28 — Add Puff Pastry Danish (Desserts)
+- Why: BrownRecipesNN prompt R7K2D9QX; add the family's tried-and-loved raspberry cream cheese danish (source: Simmer And Sage).
+- Changed: added docs/recipes/desserts/puff-pastry-danish.md (status tried-loved); Desserts nav entry in mkdocs.yml (after Gluten-Free Coconut Cream Cake); HISTORY.md. Rebuilt site/ (not committed).
+- Commits: CookBook-038.
+- Follow-ups: none.
+
 ## 2026-12-16 — Generate cookies.json and publish it to the cookie exchange site
 - Why: BrownRecipesNN prompt; make this repo the single source of the recipe list on cookies.jabatit.com.
 - Changed: scripts/generate_cookies_index.py (also writes docs/cookies.json; index.md unchanged); rebuild.sh (after a successful swap, copies it to COOKIES_SITE_DIR, default /var/www/brown-manor-cookies; failure only warns); .gitignore; README.md; CLAUDE.md; HISTORY.md. Ran ./rebuild.sh.
